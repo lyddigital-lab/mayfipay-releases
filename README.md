@@ -1,0 +1,2 @@
+# mayfipay-releases
+Téléchargements MayfiPay
